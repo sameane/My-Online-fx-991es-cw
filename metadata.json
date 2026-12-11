@@ -1,0 +1,6 @@
+{
+  "name": "Casio fx-991ES PLUS 2nd × ClassWiz 991CW",
+  "description": "Self-contained offline hybrid scientific calculator combining the Casio fx-991ES PLUS 2nd edition hardware chassis and keymap with the fx-991CW ClassWiz 4-gradation display and all 13 mathematical applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
